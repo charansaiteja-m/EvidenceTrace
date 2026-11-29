@@ -1,0 +1,12 @@
+__pycache__/
+.env
+.venv/
+*.key
+results/*.json
+results/*.csv
+results/*.md
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
