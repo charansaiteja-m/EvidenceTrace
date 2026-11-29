@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvidenceTrace | Research workbench</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="EvidenceTrace home"><span class="mark">ET</span><span><strong>EvidenceTrace</strong><small>RESEARCH WORKBENCH</small></span></a>
+    <nav aria-label="Page sections"><a href="#setup">Experiment</a><a href="#results">Results</a><a href="#inspection">Evidence</a><a href="#exports">Export</a></nav>
+    <span class="credit">M CHARAN SAI TEJA</span>
+  </div>
+</header>
+<main id="top">
+  <section class="intro">
+    <div><p class="eyebrow">AI ENGINEERING / EXPERIMENT 01</p><h1>Semantic drift analysis</h1><p>Compare repeated summarization with and without original-source access.</p></div>
+    <span class="tag" id="liveBadge">OFFLINE DEMO</span>
+  </section>
+  <aside class="setup" id="setup" aria-label="Experiment setup">
+    <section class="panel config">
+      <div class="heading"><div class="section-title"><span class="step">01</span><h2>Experiment settings</h2></div></div>
+      <label>Provider<select id="provider"><option value="demo">Offline demo (not AI)</option><option value="gemini">Google Gemini</option><option value="groq">Groq</option></select></label>
+      <div id="liveFields" hidden>
+        <p class="muted">API credentials are read from the local <code>.env</code> file or environment variables. No keys are entered in this webpage.</p>
+        <button id="loadModels" class="secondary compact">Load available models</button>
+        <label>Text model<select id="models"><option value="">Load models first</option></select></label>
+        <label>Temperature <span class="hint">Optional</span><input id="temperature" type="number" min="0" max="1" step="0.1" placeholder="Provider default"></label>
+      </div>
+      <div class="settings-grid"><label>Stages<input id="stages" type="number" min="1" max="10" value="5"></label><label>Target words<input id="words" type="number" min="10" max="250" value="35"></label><label>Replicates<input id="reps" type="number" min="1" max="5" value="1"></label></div>
+      <div class="method-note"><span class="method-dot a"></span><div><strong>Conventional</strong><small>Previous summary only</small></div><span class="method-dot b"></span><div><strong>Source-grounded</strong><small>Previous summary + source</small></div></div>
+      <p class="muted">Both methods use the same model and target length. Only access to the original source differs.</p>
+    </section>
+    <section class="panel source-panel">
+      <div class="heading"><div class="section-title"><span class="step">02</span><h2>Source material</h2></div><span class="muted">20 annotated passages</span></div>
+      <div class="source-grid"><label>Dataset passage<select id="case"></select></label><label>Batch scope<select id="scope"><option value="one">Selected passage</option><option value="five">First five passages</option><option value="all">All 20 passages</option></select></label></div>
+      <label>Source text<textarea id="source" rows="5" placeholder="Paste your source text here"></textarea></label>
+      <details class="source-options"><summary>PDF upload &amp; custom attributes</summary><div class="source-options-inner"><label>Custom source / PDF<input type="file" id="pdf" accept="application/pdf"></label><p class="muted" id="pdfHelp">PDF support optional. Paste text anytime.</p><label>Custom attributes (type | label | regex)<textarea id="customAttrs" rows="3" placeholder="number | sample size | \b50\b"></textarea></label><p class="muted">Editing a dataset source makes it custom; original annotations no longer apply. Types: fact, number, condition, uncertainty.</p></div></details>
+    </section>
+    <section class="panel actions" aria-label="Run controls">
+      <div class="run-info"><strong id="status" role="status">Ready.</strong><p id="callCount" class="muted"></p><progress id="progress" max="1" value="0" aria-label="Experiment progress"></progress></div>
+      <div class="run-buttons"><button id="run">Run paired experiment <span aria-hidden="true">→</span></button><div class="secondary-actions"><button id="resume" class="secondary" disabled>Resume</button><button id="stop" class="secondary" disabled>Stop after request</button></div></div>
+    </section>
+  </aside>
+  <div class="workspace">
+    <section class="panel overview" id="results">
+      <div class="heading"><div class="section-title"><span class="step">03</span><h2>Run overview</h2></div><span id="runLabel" class="run-label">No run yet</span></div>
+      <div class="stats"><div><small>Completed outputs</small><strong id="count">—</strong></div><div class="stat-conv"><small><span class="method-dot a"></span> Conventional retention</small><strong id="conv">—</strong></div><div class="stat-ground"><small><span class="method-dot b"></span> Grounded retention</small><strong id="ground">—</strong></div></div>
+      <p class="muted" id="metricNote">Final-stage averages; completed paired trials only. Regex proxy scores are not verified semantic accuracy.</p>
+      <div class="chart-block"><div class="chart-heading"><h3>Retention by stage</h3><div class="legend"><span><i class="a"></i> Conventional</span><span><i class="b"></i> Source-grounded</span></div></div><div id="chart" class="chart"></div></div>
+    </section>
+    <section class="panel" id="inspection">
+      <div class="heading inspect-heading"><div class="section-title"><span class="step">04</span><h2>Inspect outputs</h2></div><label class="inspect-label"><span class="sr-only">Select output</span><select id="inspect"></select></label></div>
+      <div id="compare" class="comparison"><p class="muted">Run an experiment to see the generated summaries.</p></div><div id="review"></div>
+    </section>
+    <section class="panel" id="exports">
+      <div class="heading"><div class="section-title"><span class="step">05</span><h2>Evidence record</h2></div><span class="muted">Local browser storage</span></div>
+      <div class="exports"><button class="secondary" id="json">Export JSON</button><button class="secondary" id="csv">Export CSV</button><button id="report">Export results &amp; article draft</button><button class="secondary" id="importBtn">Import saved JSON</button><input hidden type="file" accept=".json" id="importFile"><button class="secondary" id="clear">Clear run</button></div>
+      <p class="muted">Export before closing or switching ports. Keys remain in local configuration and are never included in experiment exports. Article drafts use recorded outputs, not fabricated values.</p>
+    </section>
+  </div>
+</main>
+<footer><div>EvidenceTrace · Controlled comparison, not a factuality guarantee.</div><span>Dataset: 20 fictional passages.</span></footer>
+<script src="/app.js"></script>
+</body></html>

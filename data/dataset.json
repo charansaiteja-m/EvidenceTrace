@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "ET-01",
+    "category": "Education",
+    "source": "A preliminary study of 50 students suggests the learning platform may improve examination performance by up to 15% under supervised learning conditions. The results do not establish effectiveness in independent learning.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "Sample of 50 students",
+        "groups": [
+          [
+            "\\b50\\b"
+          ],
+          [
+            "student"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "uncertainty",
+        "label": "Tentative finding",
+        "groups": [
+          [
+            "may|might|suggest|preliminary|possible"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "number",
+        "label": "Upper bound of 15%",
+        "groups": [
+          [
+            "15\\s*%|15 percent"
+          ],
+          [
+            "up to|at most|maximum"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Supervised learning",
+        "groups": [
+          [
+            "supervis"
+          ]
+        ]
+      },
+      {
+        "id": "A5",
+        "kind": "condition",
+        "label": "Independent learning not established",
+        "groups": [
+          [
+            "independent|unsupervised"
+          ],
+          [
+            "not|no evidence|uncertain"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-02",
+    "category": "Science",
+    "source": "A laboratory experiment involving 24 samples found that a new coating reduced corrosion by approximately 8% after 48 hours in saltwater. The result may not generalize to outdoor environments.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "24 samples",
+        "groups": [
+          [
+            "\\b24\\b"
+          ],
+          [
+            "sample"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "Approximately 8%",
+        "groups": [
+          [
+            "8\\s*%|8 percent"
+          ],
+          [
+            "approximat|about|roughly|around"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "48 hours in saltwater",
+        "groups": [
+          [
+            "48\\s*(hours|h)"
+          ],
+          [
+            "salt\\s*water"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Outdoor generalization uncertain",
+        "groups": [
+          [
+            "outdoor"
+          ],
+          [
+            "may not|might not|uncertain|not generaliz"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-03",
+    "category": "Business",
+    "source": "A pilot involving three stores recorded a 12% reduction in waste during a two-week promotion. The result coincided with a change in supplier and does not demonstrate causation.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "Three stores",
+        "groups": [
+          [
+            "\\b(3|three)\\b"
+          ],
+          [
+            "store"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "12% waste reduction",
+        "groups": [
+          [
+            "12\\s*%|12 percent"
+          ],
+          [
+            "waste"
+          ],
+          [
+            "reduc|lower|decreas"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Two-week promotion",
+        "groups": [
+          [
+            "two.week|2.week|14 days"
+          ],
+          [
+            "promotion"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "No established causation",
+        "groups": [
+          [
+            "not.*caus|no.*caus|cannot.*caus|causation.*uncertain"
+          ]
+        ]
+      },
+      {
+        "id": "A5",
+        "kind": "fact",
+        "label": "Supplier change",
+        "groups": [
+          [
+            "supplier"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-04",
+    "category": "Technology",
+    "source": "In a controlled benchmark, a prototype processed 200 requests per second on a local machine with 16 GB of RAM. The measurement excluded network latency; production throughput remains unknown.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "200 requests per second",
+        "groups": [
+          [
+            "\\b200\\b"
+          ],
+          [
+            "requests per second|requests/s|rps"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Local machine with 16 GB RAM",
+        "groups": [
+          [
+            "\\b16\\s*GB"
+          ],
+          [
+            "local|machine"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Network latency excluded",
+        "groups": [
+          [
+            "network latency"
+          ],
+          [
+            "exclud|not includ|without"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Production throughput unknown",
+        "groups": [
+          [
+            "production"
+          ],
+          [
+            "unknown|uncertain|not.*established|untested"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-05",
+    "category": "Policy",
+    "source": "A fictional university permits late submissions within 48 hours only when a documented technical outage is verified. The policy does not apply to final examinations. Approval is not guaranteed.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "48-hour limit",
+        "groups": [
+          [
+            "48\\s*(hours|h)|two days"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Verified documented outage",
+        "groups": [
+          [
+            "outage"
+          ],
+          [
+            "verif|document"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Final exams excluded",
+        "groups": [
+          [
+            "final exam"
+          ],
+          [
+            "not|exclud|except"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Approval not guaranteed",
+        "groups": [
+          [
+            "approv"
+          ],
+          [
+            "not.*guarante|no.*guarante|not automatic"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-06",
+    "category": "Science",
+    "source": "A simulated field trial on 18 plots recorded a median yield increase of 6% during one dry season. The researchers did not measure effects during wet seasons, so broader seasonal effects remain uncertain.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "18 plots",
+        "groups": [
+          [
+            "\\b18\\b"
+          ],
+          [
+            "plot"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "Median 6% increase",
+        "groups": [
+          [
+            "6\\s*%|6 percent"
+          ],
+          [
+            "median"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "One dry season",
+        "groups": [
+          [
+            "dry season"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Wet-season effects unknown",
+        "groups": [
+          [
+            "wet season"
+          ],
+          [
+            "not|unknown|uncertain"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-07",
+    "category": "Business",
+    "source": "A warehouse trial shortened median packing time from 14 to 11 minutes for small parcels. Fragile items were excluded, and the improvement was observed only during weekday shifts.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "14 to 11 minutes",
+        "groups": [
+          [
+            "\\b14\\b"
+          ],
+          [
+            "\\b11\\b"
+          ],
+          [
+            "minute"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Small parcels",
+        "groups": [
+          [
+            "small parcel"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Fragile items excluded",
+        "groups": [
+          [
+            "fragile"
+          ],
+          [
+            "exclud|not|except"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Weekday shifts",
+        "groups": [
+          [
+            "weekday"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-08",
+    "category": "Education",
+    "source": "A tutoring pilot with 32 volunteers reported an average score gain of 4 points on a 100-point quiz. Participants selected themselves, and the results cannot establish that tutoring caused the gain.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "32 volunteers",
+        "groups": [
+          [
+            "\\b32\\b"
+          ],
+          [
+            "volunteer"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "Average 4 points",
+        "groups": [
+          [
+            "\\b4\\s*points?"
+          ],
+          [
+            "average|mean"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "number",
+        "label": "100-point scale",
+        "groups": [
+          [
+            "100.point|out of 100"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Causal effect not established",
+        "groups": [
+          [
+            "caus"
+          ],
+          [
+            "cannot|not|no evidence"
+          ]
+        ]
+      },
+      {
+        "id": "A5",
+        "kind": "condition",
+        "label": "Self-selected sample",
+        "groups": [
+          [
+            "self.select|selected themselves"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-09",
+    "category": "Technology",
+    "source": "The test service had a median response time of 75 milliseconds across 1,000 requests after warm-up. Cold starts were excluded and the results apply only to the test configuration.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "Median 75 ms",
+        "groups": [
+          [
+            "75\\s*(ms|milliseconds)"
+          ],
+          [
+            "median"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "fact",
+        "label": "1,000 requests",
+        "groups": [
+          [
+            "1,?000\\s*request"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "After warm-up",
+        "groups": [
+          [
+            "warm.up"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Cold starts excluded",
+        "groups": [
+          [
+            "cold start"
+          ],
+          [
+            "exclud|not"
+          ]
+        ]
+      },
+      {
+        "id": "A5",
+        "kind": "condition",
+        "label": "Test configuration only",
+        "groups": [
+          [
+            "test configuration|test setup"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-10",
+    "category": "Policy",
+    "source": "A sample refund policy allows returns within 14 days if the product is unused and a receipt is provided. Custom orders are excluded unless defective.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "14-day window",
+        "groups": [
+          [
+            "14\\s*days|14.day|two weeks"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Unused product",
+        "groups": [
+          [
+            "unused"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Receipt required",
+        "groups": [
+          [
+            "receipt"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Custom orders excluded unless defective",
+        "groups": [
+          [
+            "custom"
+          ],
+          [
+            "defect"
+          ],
+          [
+            "exclud|unless|except"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-11",
+    "category": "Science",
+    "source": "In a simulated experiment with 60 sensors, the estimated error fell by around 3% at room temperature. No measurements were made below freezing, and the estimate has not been independently replicated.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "60 sensors",
+        "groups": [
+          [
+            "\\b60\\b"
+          ],
+          [
+            "sensor"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "Around 3%",
+        "groups": [
+          [
+            "3\\s*%|3 percent"
+          ],
+          [
+            "around|about|approximat|roughly|estimat"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Room temperature",
+        "groups": [
+          [
+            "room temperature"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Below-freezing untested",
+        "groups": [
+          [
+            "freez"
+          ],
+          [
+            "no|not|untested"
+          ]
+        ]
+      },
+      {
+        "id": "A5",
+        "kind": "uncertainty",
+        "label": "No independent replication",
+        "groups": [
+          [
+            "replicat"
+          ],
+          [
+            "not|no|unreplicat"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-12",
+    "category": "Business",
+    "source": "A fictional sales report forecasts revenue of between 8 and 10 million rupees next quarter, assuming current demand continues. The forecast excludes potential new contracts and is not a guaranteed outcome.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "8–10 million rupees",
+        "groups": [
+          [
+            "\\b8\\b"
+          ],
+          [
+            "\\b10\\b"
+          ],
+          [
+            "million"
+          ],
+          [
+            "rupee|INR|₹"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Current demand continues",
+        "groups": [
+          [
+            "demand"
+          ],
+          [
+            "continu|assum"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "New contracts excluded",
+        "groups": [
+          [
+            "contract"
+          ],
+          [
+            "exclud|not includ"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Forecast not guaranteed",
+        "groups": [
+          [
+            "forecast|project"
+          ],
+          [
+            "not.*guarante|uncertain|estimate"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-13",
+    "category": "Education",
+    "source": "A mock attendance rule requires at least 75% attendance for laboratory eligibility. Medical absences may be considered individually; they are not automatically excused.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "At least 75%",
+        "groups": [
+          [
+            "75\\s*%|75 percent"
+          ],
+          [
+            "at least|minimum|or more"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "fact",
+        "label": "Laboratory eligibility",
+        "groups": [
+          [
+            "lab"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "uncertainty",
+        "label": "Medical exceptions discretionary",
+        "groups": [
+          [
+            "medical"
+          ],
+          [
+            "may|individual|case.by.case"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "No automatic excuse",
+        "groups": [
+          [
+            "not automatic|not.*automatically|no automatic"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-14",
+    "category": "Technology",
+    "source": "A prototype compression tool reduced file size by up to 30% on text files, with no observed data loss in 40 tests. Image and video files were not tested.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "Up to 30%",
+        "groups": [
+          [
+            "30\\s*%|30 percent"
+          ],
+          [
+            "up to|at most|maximum"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Text files only",
+        "groups": [
+          [
+            "text file"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "fact",
+        "label": "40 tests",
+        "groups": [
+          [
+            "\\b40\\b"
+          ],
+          [
+            "test"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Images and videos not tested",
+        "groups": [
+          [
+            "image"
+          ],
+          [
+            "video"
+          ],
+          [
+            "not|untested|exclud"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-15",
+    "category": "Policy",
+    "source": "A sample transport grant covers up to 500 rupees per month for eligible students living more than 10 kilometres from campus. Awards depend on available funds.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "Up to 500 rupees monthly",
+        "groups": [
+          [
+            "\\b500\\b"
+          ],
+          [
+            "rupee|INR|₹"
+          ],
+          [
+            "up to|maximum|at most"
+          ],
+          [
+            "month"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "More than 10 km from campus",
+        "groups": [
+          [
+            "10\\s*(km|kilomet)"
+          ],
+          [
+            "more than|over|beyond"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Eligible students",
+        "groups": [
+          [
+            "eligible"
+          ],
+          [
+            "student"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Funding dependent",
+        "groups": [
+          [
+            "fund"
+          ],
+          [
+            "depend|subject|availab"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-16",
+    "category": "Science",
+    "source": "A preliminary simulation estimates that a controller could reduce power use by 9% under steady load. Transient loads were not modeled, and hardware testing is still pending.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "Estimated 9%",
+        "groups": [
+          [
+            "9\\s*%|9 percent"
+          ],
+          [
+            "estimat|simulat|could|preliminary"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Steady load",
+        "groups": [
+          [
+            "steady load"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Transient loads not modeled",
+        "groups": [
+          [
+            "transient"
+          ],
+          [
+            "not|exclud|unmodeled"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Hardware tests pending",
+        "groups": [
+          [
+            "hardware"
+          ],
+          [
+            "pending|not|await|untested"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-17",
+    "category": "Business",
+    "source": "A sample customer survey of 120 respondents found that 62% preferred a new interface. Participation was voluntary, and nonrespondents were not represented.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "120 respondents",
+        "groups": [
+          [
+            "\\b120\\b"
+          ],
+          [
+            "respond|participant"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "62% preference",
+        "groups": [
+          [
+            "62\\s*%|62 percent"
+          ],
+          [
+            "prefer"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Voluntary participation",
+        "groups": [
+          [
+            "voluntar|self.select"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Nonrespondents not represented",
+        "groups": [
+          [
+            "non.respond|nonrespond"
+          ],
+          [
+            "not|exclud|unrepresented"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-18",
+    "category": "Technology",
+    "source": "A local inference experiment measured a mean throughput of 45 images per second using batch size 8. The result excludes data loading and does not predict performance on other devices.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "Mean 45 images per second",
+        "groups": [
+          [
+            "\\b45\\b"
+          ],
+          [
+            "image"
+          ],
+          [
+            "per second|/s"
+          ],
+          [
+            "mean|average"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "condition",
+        "label": "Batch size 8",
+        "groups": [
+          [
+            "batch\\s*(size\\s*)?8"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Data loading excluded",
+        "groups": [
+          [
+            "data loading"
+          ],
+          [
+            "exclud|not|without"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Other devices unknown",
+        "groups": [
+          [
+            "other device"
+          ],
+          [
+            "not|unknown|uncertain"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-19",
+    "category": "Education",
+    "source": "A revision experiment with 20 students found a correlation of 0.4 between practice time and quiz scores. The result does not imply causation and may not generalize beyond the class.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "fact",
+        "label": "20 students",
+        "groups": [
+          [
+            "\\b20\\b"
+          ],
+          [
+            "student"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "Correlation 0.4",
+        "groups": [
+          [
+            "0\\.4\\b"
+          ],
+          [
+            "correlat"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "uncertainty",
+        "label": "Not causal",
+        "groups": [
+          [
+            "caus"
+          ],
+          [
+            "not|no|cannot"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "uncertainty",
+        "label": "Limited generalization",
+        "groups": [
+          [
+            "class"
+          ],
+          [
+            "may not|might not|limited|not generaliz"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ET-20",
+    "category": "Policy",
+    "source": "A fictional library permits borrowing five books for 21 days. Renewals are available only if no other reader has reserved the book; overdue fines are not automatically waived.",
+    "attributes": [
+      {
+        "id": "A1",
+        "kind": "number",
+        "label": "Five books",
+        "groups": [
+          [
+            "\\b(5|five)\\b"
+          ],
+          [
+            "book"
+          ]
+        ]
+      },
+      {
+        "id": "A2",
+        "kind": "number",
+        "label": "21 days",
+        "groups": [
+          [
+            "21\\s*days|three weeks"
+          ]
+        ]
+      },
+      {
+        "id": "A3",
+        "kind": "condition",
+        "label": "Renew only if unreserved",
+        "groups": [
+          [
+            "renew"
+          ],
+          [
+            "reserv"
+          ],
+          [
+            "no|not|unless|unreserved"
+          ]
+        ]
+      },
+      {
+        "id": "A4",
+        "kind": "condition",
+        "label": "Fines not automatically waived",
+        "groups": [
+          [
+            "fine"
+          ],
+          [
+            "not.*waiv|no.*waiv|not automatic"
+          ]
+        ]
+      }
+    ]
+  }
+]
